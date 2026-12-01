@@ -20,7 +20,7 @@ Now:
 
 Research
 ======
-My research interests lie at the intersection of Human-centred AI, Responsible AI and AI for Material & Embodied Intelligence. My work has been published in CHI, CSCW, UIST, Ubicomp, FAcct and EMNLP. Please check my [publications](https://scholar.google.com/citations?user=BJg8enwAAAAJ&hl=zh-TW) for more details (更文也没有那么勤奋). 
+My research interests lie at the intersection of Human-centred AI, Responsible AI and AI for Material & Embodied Intelligence. My work has been published in top-tier CORE A*/A-ranked conferences and journals, including CHI, CSCW, UIST, Ubicomp, FAcct, AAAI and EMNLP. Please check my [publications](https://scholar.google.com/citations?user=BJg8enwAAAAJ&hl=zh-TW) for more details (更文倒也没晋江那么勤奋). 
 My research interests include:
 *   Ambient Intelligence & Physical Computing in Health and Medicine
 *   AI4Science in Materials, Devices & Therapeutics
